@@ -1,0 +1,24 @@
+:root {
+  --ink: #17211b;
+  --muted: #677168;
+  --paper: #f4f2ea;
+  --surface: #fbfaf6;
+  --line: #d8dacf;
+  --green: #247a4b;
+  --lime: #ccebd3;
+  --orange: #ed7654;
+  font-family: "Trebuchet MS", "Segoe UI", sans-serif;
+  color: var(--ink);
+  background: var(--paper);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; min-width: 320px; }
+button, a { font: inherit; }
+a { color: inherit; }
+img { max-width: 100%; }
+#root { min-height: 100vh; }
